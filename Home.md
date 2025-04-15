@@ -1,1 +1,3 @@
-Welcome to the ticket-to-ride-tatkal wiki!
+# Welcome to the ticket-to-ride-tatkal!
+
+Tatkal
