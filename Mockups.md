@@ -27,5 +27,6 @@
 ![mockup-24](https://github.com/user-attachments/assets/e89ac11b-38c7-4703-a5cf-3ce29a0f604f)
 
 To download the pdf:
-[Mockups.pdf](https://github.com/user-attachments/files/19776562/Mockups-com
-pressed.pdf)
+[Mockups-compressed.pdf](https://github.com/user-attachments/files/19837076/Mockups-compressed.pdf)
+
+
